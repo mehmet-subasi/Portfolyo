@@ -1,6 +1,6 @@
 # Mehmet Subaşı | Mühendislik Projelerim
 
-Bilgisayar Mühendisi, Ankara
+Bilgisayar Mühendisi
 
 [Proje dokümanını aç](https://mehmet-subasi.github.io/Portfolyo/Mehmet_Subasi_Portfolyo.pdf)
 
