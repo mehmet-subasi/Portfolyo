@@ -2,7 +2,7 @@
 
 Bilgisayar Mühendisi, Ankara
 
-[Proje dokümanını aç](https://mehmet-subasi.github.io/Muhendislik-Projelerim/Mehmet_Subasi_Proje_Dokumani_TR.pdf)
+[Proje dokümanını aç](https://mehmet-subasi.github.io/Portfolyo/Mehmet_Subasi_Portfolyo.pdf)
 
 ## Projeler
 - **Robot Kol Simülasyonu (ekip projesi):** Python, OpenCV, MediaPipe, PyBullet
